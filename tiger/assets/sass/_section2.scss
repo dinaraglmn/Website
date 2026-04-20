@@ -1,0 +1,35 @@
+@mixin Dislay($display, $align, $justify, $gap, $direction, $wrap) {
+  display: $display;
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+  flex-direction: $direction;
+  flex-wrap: $wrap;
+}
+
+@mixin TextColor($color, $size, $font, $line) {
+  color: $color;
+  font-size: $size;
+  font-weight: $font;
+  line-height: $line;
+}
+
+%fontOfText {
+  line-height: normal;
+  font-style: normal;
+}
+
+%fontOfTex2 {
+  font-style: normal;
+}
+.section2 {
+  width: 100%;
+  .div_img {
+      @include Dislay(flex, center, space-between, 20px, '', '');
+      width: 100%;
+      img {
+          height: 200px;
+          // width: 19%;
+      }
+  }
+}
